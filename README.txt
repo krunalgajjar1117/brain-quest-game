@@ -1,28 +1,18 @@
-BRAIN QUEST — Mind Adventure
-Version 0.2 mobile-first web/PWA prototype
+BRAIN QUEST — MIND ADVENTURE (ADVANCED EDITION)
 
-FILES
-- index.html: responsive game with English/Gujarati interface.
-- manifest.webmanifest: installable web-app metadata.
-- sw.js: basic offline cache for the app shell.
+HOW TO PLAY
+1. Open index.html in Chrome or another modern browser.
+2. Choose Brain Sparks, Maze Quest, or Memory Match.
+3. Use the Gujarati / English button to change language.
+4. Use the speaker button to turn sound effects on or off.
 
-GAME MODES
-- Brain Sparks: arithmetic and number-pattern questions.
-- Maze Quest: navigate to the treasure.
-- Memory Match: find matching pairs.
-- Target Tactics: choose two numbers that add to the target.
+NEW ADVANCED FEATURES
+- Sound effects generated in the browser (no separate audio files needed).
+- 30-second countdown, which gets shorter as levels rise.
+- Three lives per level; wrong answers and missed memory pairs cost a life.
+- Every fifth level is a Boss Level with a harder challenge and bonus rewards.
+- Retry a failed level without losing your level progress.
+- Stars, best score, and solved count are saved on the device.
+- Works offline after the page has been opened once if the browser keeps the page cached.
 
-MOBILE PLAY
-Open the hosted website in Chrome on Android. Use Chrome menu > Add to Home screen (or Install app if offered). PWA installation requires HTTPS hosting; GitHub Pages provides HTTPS.
-
-PUBLISHING
-1. Create a PUBLIC GitHub repository named brain-quest-game.
-2. Upload all three files to the repository root (not the ZIP itself).
-3. Settings > Pages > Deploy from a branch > main > /(root) > Save.
-4. Wait for GitHub Pages to publish the HTTPS website.
-
-IMPORTANT
-This is a prototype, not a finished commercial game or Android App Bundle. Scores are stored only in the browser/device and are not synced. Offline caching starts after the first successful online visit. The game currently contains a small set of repeatable generated challenges, not 50 individually authored levels.
-
-PLAY STORE / EARNING
-A Play Store release needs a properly packaged Android app, signed AAB, store assets, policy declarations, testing and review. Play Console registration has a fee. AdMob requires eligibility, app review and policy-compliant ad integration. Since the intended audience includes children, do not add ads until Families policy, consent, SDK and age handling have been reviewed.
+The game is bilingual (Gujarati and English) and designed for mobile and desktop browsers.
